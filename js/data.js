@@ -196,6 +196,18 @@
         { en: 'flower', vi: 'bông hoa', emoji: '🌸' },
         { en: 'leaf', vi: 'chiếc lá', emoji: '🍃' }
       ]
+    },
+    {
+      id: 'birthday', en: 'Birthday', vi: 'Sinh nhật', icon: '🎂', tint: '#ffd9ec',
+      items: [
+        { en: 'birthday cake', vi: 'bánh sinh nhật', emoji: '🎂', say: 'Happy birthday!' },
+        { en: 'candle', vi: 'cây nến', emoji: '🕯️' },
+        { en: 'present', vi: 'món quà', emoji: '🎁' },
+        { en: 'balloon', vi: 'bóng bay', art: 'balloon', emoji: '🎈' },
+        { en: 'party hat', vi: 'mũ sinh nhật', art: 'partyHat', emoji: '🥳' },
+        { en: 'cupcake', vi: 'bánh cupcake', emoji: '🧁' },
+        { en: 'candy', vi: 'kẹo', emoji: '🍬' }
+      ]
     }
   ];
 })();

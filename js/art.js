@@ -83,5 +83,15 @@
     `<path d="M100 146l-9 13h18z" fill="#7a6a9a"/>` +
     `<path d="M100 159c-12 12 10 16 0 28s4 10 0 13" fill="none" stroke="#7a6a9a" stroke-width="3" stroke-linecap="round"/>`;
 
-  window.ART_SVG = { mommy, daddy, baby, grandma, grandpa, brother, sister, family, balloon };
+  // Mũ sinh nhật: không có emoji riêng (🥳 là mặt người đội mũ).
+  const partyHat =
+    `<path d="M100 22L152 166q-52 18-104 0z" fill="#4dabf7"/>` +
+    `<circle cx="96" cy="72" r="7" fill="#fff"/><circle cx="110" cy="104" r="8" fill="#ffd43b"/>` +
+    `<circle cx="82" cy="130" r="8" fill="#fff"/><circle cx="122" cy="146" r="7" fill="#fff"/>` +
+    `<circle cx="98" cy="150" r="6" fill="#ffd43b"/><circle cx="74" cy="158" r="5" fill="#ffd43b"/>` +
+    `<ellipse cx="100" cy="168" rx="54" ry="13" fill="#ffd43b"/>` +
+    `<path d="M86 20l-8-6M114 20l8-6M100 8V0" stroke="#51cf66" stroke-width="4" stroke-linecap="round"/>` +
+    `<circle cx="100" cy="20" r="14" fill="#51cf66"/>`;
+
+  window.ART_SVG = { mommy, daddy, baby, grandma, grandpa, brother, sister, family, balloon, partyHat };
 })();
