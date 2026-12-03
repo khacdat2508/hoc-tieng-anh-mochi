@@ -200,7 +200,7 @@
     {
       id: 'birthday', en: 'Birthday', vi: 'Sinh nhật', icon: '🎂', tint: '#ffd9ec',
       items: [
-        { en: 'birthday cake', vi: 'bánh sinh nhật', emoji: '🎂', say: 'Happy birthday!' },
+        { en: 'birthday cake', vi: 'bánh sinh nhật', emoji: '🎂' },
         { en: 'candle', vi: 'cây nến', emoji: '🕯️' },
         { en: 'present', vi: 'món quà', emoji: '🎁' },
         { en: 'balloon', vi: 'bóng bay', art: 'balloon', emoji: '🎈' },
